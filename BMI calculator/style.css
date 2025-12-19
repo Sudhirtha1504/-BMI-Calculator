@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: #fff;
+    width: 320px;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+    outline: none;
+}
+
+input:focus {
+    border-color: #185a9d;
+}
+
+.buttons {
+    margin: 15px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #185a9d;
+    color: white;
+    cursor: pointer;
+}
+
+button.reset {
+    background: #777;
+}
+
+.result {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    display: none;
+    color: white;
+}
+
+.result.underweight {
+    background: #3498db;
+}
+
+.result.normal {
+    background: #2ecc71;
+}
+
+.result.overweight {
+    background: #e67e22;
+}
